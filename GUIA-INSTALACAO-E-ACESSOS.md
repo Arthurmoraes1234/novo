@@ -132,7 +132,7 @@ Copiar as pastas de `skills/` deste repositório para esse caminho:
 - `editor-video`
 - `pagina-vendas-low-ticket-enxuta`
 - `an-lise-de-tr-fego-criativos-oferta-e-escala`
-- `comportamento-neurovenda` (quando estiver no repo)
+- `comportamento-neurovenda`
 
 ### Editor de vídeo
 

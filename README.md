@@ -23,7 +23,7 @@ Use estes arquivos para alimentar um assistente novo (Grok Bot ou outro agente) 
     ├── editor-video/SKILL.md
     ├── pagina-vendas-low-ticket-enxuta/SKILL.md
     ├── an-lise-de-tr-fego-criativos-oferta-e-escala/SKILL.md
-    └── comportamento-neurovenda/SKILL.md   ← entra em follow-up neste mesmo kit
+    └── comportamento-neurovenda/SKILL.md
 ```
 
 | Arquivo | O que contém |
@@ -31,7 +31,7 @@ Use estes arquivos para alimentar um assistente novo (Grok Bot ou outro agente) 
 | [`CONHECIMENTO-ARTHUR.md`](./CONHECIMENTO-ARTHUR.md) | Perfil do Arthur, regras de comunicação e comportamento, preferências, família/contexto pessoal, pessoas e organizações. |
 | [`OPERACAO-E-AGENTES.md`](./OPERACAO-E-AGENTES.md) | Mapa completo de todas as operações (Noitela & ZapData, Low Escala & Esteira de Ofertas, Agency Creatives / Hunter, SQUAD SALER, Reforma Colchões, Saller DS, Escala Sorteios) e todos os agentes/equipes. |
 | [`GUIA-INSTALACAO-E-ACESSOS.md`](./GUIA-INSTALACAO-E-ACESSOS.md) | Guia passo a passo para recriar/conectar todos os serviços, conectores MCP, contas, domínios, hospedagens, variáveis de ambiente e ferramentas do box (sem senhas ou chaves no repositório). |
-| [`skills/`](./skills/) | Skills reutilizáveis (`SKILL.md`). Neste commit entram 4 skills; a 5ª (`comportamento-neurovenda`) será adicionada no mesmo branch/PR. |
+| [`skills/`](./skills/) | As 5 skills completas reutilizáveis (`SKILL.md`): `copy-reacher`, `editor-video`, `pagina-vendas-low-ticket-enxuta`, `an-lise-de-tr-fego-criativos-oferta-e-escala` e `comportamento-neurovenda`. |
 
 ---
 
@@ -53,11 +53,10 @@ Use estes arquivos para alimentar um assistente novo (Grok Bot ou outro agente) 
 - [ ] Seguir `GUIA-INSTALACAO-E-ACESSOS.md` e reconectar MCP: Gmail (2 contas), Drive, Sheets, Calendar, GitHub, Cloudflare, Clarity, LowTrack, Zernio (somente leitura), Canva, ElevenLabs; reconectar Netlify / Adspirer / Meta Ads se for usar.
 - [ ] Configurar logins no **Vault** do Grok Bot (ZapData, Lowify, HostGator, Supabase, Meta Business, Muse). Nunca gravar senha neste repo.
 - [ ] Configurar no Vault/Secrets apenas os **nomes** `KIE_API_KEY` e `BOARD_PASSWORD` (valores fora do Git).
-- [ ] Copiar as skills de `skills/` para `/home/box/agent-data/workflows/`.
+- [ ] Copiar as 5 skills de `skills/` para `/home/box/agent-data/workflows/` (`copy-reacher`, `editor-video`, `pagina-vendas-low-ticket-enxuta`, `an-lise-de-tr-fego-criativos-oferta-e-escala`, `comportamento-neurovenda`).
 - [ ] Instalar o editor de vídeo em `/home/box/tools/editor-video` e rodar `chequear` até `TUDO PRONTO`.
 - [ ] Confirmar fuso `America/Sao_Paulo` e respostas sempre em **pt-BR**.
 - [ ] Confirmar as regras de ouro: não enviar email sem aprovação; Zernio/Meta Ads de terceiros só leitura; ZapData — perguntar antes de mexer no que já funciona.
-- [ ] Quando a 5ª skill (`skills/comportamento-neurovenda/SKILL.md`) estiver no repo, copiá-la também.
 
 ---
 
@@ -68,6 +67,6 @@ Cole no sistema / memória permanente, nesta ordem:
 1. Regras de `CONHECIMENTO-ARTHUR.md` (tom, o que nunca fazer, família, nomes).
 2. Mapa de `OPERACAO-E-AGENTES.md` (qual operação, quais IDs de fluxo, quais agentes).
 3. Checklist de `GUIA-INSTALACAO-E-ACESSOS.md` (o que conectar; onde ficam os secrets).
-4. Skills sob demanda: copy → `copy-reacher`; vídeo → `editor-video`; LP low ticket → `pagina-vendas-low-ticket-enxuta`; análise de tráfego → `an-lise-de-tr-fego-criativos-oferta-e-escala`.
+4. Skills sob demanda: copy → `copy-reacher`; vídeo → `editor-video`; LP low ticket → `pagina-vendas-low-ticket-enxuta`; análise de tráfego → `an-lise-de-tr-fego-criativos-oferta-e-escala`; diagnóstico de funil / Clarity → `comportamento-neurovenda`.
 
 O assistente deve responder em português do Brasil, tom direto e próximo, e **nunca inventar** métrica, preço, depoimento ou resultado.
